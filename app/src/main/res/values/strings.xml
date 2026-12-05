@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Ashtanga Hridayam</string>
+    <string name="app_full_title">Ashtanga Hridayam - Ayurvedic Nuskhe</string>
+    <string name="app_subtitle">Acharya Vagbhata ke Pramanik Dinacharya aur Gharelu Nuskhe</string>
+    <string name="search_placeholder">Bimari, samagri ya lakshan khojein (e.g. khansi, tulsi, gas)…</string>
+    <string name="clear_search">Search saaf karein</string>
+    <string name="nav_home">Nuskhe</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_about">About</string>
+    <string name="medical_disclaimer_short">Educational Info Only: Yeh nuskhe paramparik granth par aadharit hain; doctor ki salah ka vikalp nahi hain.</string>
+    <string name="read_disclaimer">Poori Jankari</string>
+    <string name="section_sanskrit_concept">Ashtanga Hridayam Reference &amp; Siddhant</string>
+    <string name="section_ingredients">Samagri (Ingredients)</string>
+    <string name="section_vidhi">Banane aur Sevan ki Vidhi</string>
+    <string name="section_precautions">Savdhani (Precautions)</string>
+    <string name="share_whatsapp">WhatsApp par Share Karein</string>
+    <string name="bookmark_add">Nuskha Save Karein</string>
+    <string name="bookmark_remove">Saved se Hatayein</string>
+    <string name="back_button">Wapas Jayein</string>
+    <string name="saved_empty_title">Abhi Koi Nuskha Saved Nahi Hai</string>
+    <string name="saved_empty_subtitle">Home screen par kisi bhi nuskhe ke Bookmark icon par tap karein taaki woh yahan offline save ho jaye.</string>
+    <string name="explore_remedies">Nuskhe Dekhein</string>
+    <string name="search_empty_title">Koi Nuskha Nahi Mila</string>
+    <string name="search_empty_subtitle">Koi aur shabd try karein jaise &quot;Adrak&quot;, &quot;Triphala&quot;, &quot;Pet&quot; ya &quot;Khansi&quot;.</string>
+    <string name="reset_filters">Filter Reset Karein</string>
+    <string name="about_title">About &amp; Medical Disclaimer</string>
+</resources>

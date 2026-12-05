@@ -1,0 +1,6 @@
+{
+  "name": "Ashtanga Hridayam",
+  "description": "Ashtanga Hridayam - Ayurvedic Nuskhe: Authentic Dinacharya and safe Gharelu Nuskhe in Hinglish inspired by Acharya Vagbhata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
